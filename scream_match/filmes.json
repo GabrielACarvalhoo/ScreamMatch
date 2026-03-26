@@ -1,0 +1,26 @@
+[
+  {
+    "Nome": "Batman",
+    "AnoDeLancamento": 1989,
+    "IncluidoNoPlano": false,
+    "SomaAvaliacao": 0.0,
+    "TotalDeAvaliacao": 0,
+    "DuracaoEmMinutos": 12
+  },
+  {
+    "Nome": "Matrix",
+    "AnoDeLancamento": 1993,
+    "IncluidoNoPlano": false,
+    "SomaAvaliacao": 0.0,
+    "TotalDeAvaliacao": 0,
+    "DuracaoEmMinutos": 60
+  },
+  {
+    "Nome": "Dogville",
+    "AnoDeLancamento": 2003,
+    "IncluidoNoPlano": false,
+    "SomaAvaliacao": 0.0,
+    "TotalDeAvaliacao": 0,
+    "DuracaoEmMinutos": 17
+  }
+]
